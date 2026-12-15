@@ -1,0 +1,6 @@
+{
+  "name": "INKdica",
+  "description": "Custom web applications and interactive business management tools built for Trinidad & Tobago small businesses, integrated with the Vtopia Ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
