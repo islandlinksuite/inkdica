@@ -52,19 +52,19 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="py-16 lg:py-24 bg-slate-50 border-b border-slate-200 relative"
+      className="py-16 lg:py-24 bg-[#F7F5FC] border-b border-slate-200 relative"
     >
       {/* Instant Confirmation Toast */}
       {showToast && submittedLead && (
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-5 right-5 z-50 max-w-sm bg-[#14388C] text-white border border-[#1E40AF] rounded-xl p-4 shadow-lg flex items-start gap-3"
+          className="fixed bottom-5 right-5 z-50 max-w-sm bg-[#170C3B] text-white border border-[#2E1A6B] rounded-xl p-4 shadow-lg flex items-start gap-3"
         >
           <CheckCircle2 className="w-5 h-5 text-[#22C55E] shrink-0 mt-0.5" />
           <div className="text-xs space-y-1">
             <p className="font-semibold text-sm">Consultation Request Received</p>
-            <p className="text-sky-100 leading-relaxed">
+            <p className="text-violet-100 leading-relaxed">
               Thanks {submittedLead.contactPerson}. Our team will message{' '}
               <span className="font-mono text-[#FACC15]">{submittedLead.whatsappNumber}</span>{' '}
               shortly about {submittedLead.businessName}.
@@ -74,7 +74,7 @@ export function ContactSection() {
             type="button"
             onClick={() => setShowToast(false)}
             aria-label="Dismiss notification"
-            className="text-sky-200 hover:text-white p-1"
+            className="text-violet-200 hover:text-white p-1"
           >
             <X className="w-4 h-4" />
           </button>
@@ -86,10 +86,10 @@ export function ContactSection() {
           {/* Left 7 Cols: Quick Consultation Form */}
           <div className="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-xs">
             <div className="mb-6">
-              <span className="inline-block bg-[#FDE047] text-[#14388C] text-xs font-bold px-3 py-1 rounded-md mb-3">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#6D28D9] mb-2">
                 40% OFF Introductory Consultation
-              </span>
-              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+              </p>
+              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#170C3B] tracking-tight">
                 Request your custom web app plan
               </h2>
               <p className="mt-2 text-sm text-slate-600">
@@ -147,7 +147,7 @@ export function ContactSection() {
                       setForm((prev) => ({ ...prev, businessName: e.target.value }))
                     }
                     placeholder="Your business name"
-                    className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#14388C]"
+                    className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6D28D9]"
                   />
                 </div>
 
@@ -167,7 +167,7 @@ export function ContactSection() {
                       setForm((prev) => ({ ...prev, contactPerson: e.target.value }))
                     }
                     placeholder="Your full name"
-                    className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#14388C]"
+                    className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6D28D9]"
                   />
                 </div>
               </div>
@@ -189,7 +189,7 @@ export function ContactSection() {
                       setForm((prev) => ({ ...prev, whatsappNumber: e.target.value }))
                     }
                     placeholder="+1 (868) 000-0000"
-                    className="w-full px-3.5 py-2.5 text-sm font-mono bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#14388C]"
+                    className="w-full px-3.5 py-2.5 text-sm font-mono bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6D28D9]"
                   />
                 </div>
 
@@ -206,7 +206,7 @@ export function ContactSection() {
                     onChange={(e) =>
                       setForm((prev) => ({ ...prev, businessType: e.target.value }))
                     }
-                    className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#14388C]"
+                    className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6D28D9]"
                   >
                     <option value="Retail Store">Retail Store</option>
                     <option value="Food & Beverage">Food &amp; Beverage</option>
@@ -231,7 +231,7 @@ export function ContactSection() {
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, primaryGoal: e.target.value }))
                   }
-                  className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#14388C]"
+                  className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6D28D9]"
                 >
                   <option value="Online Orders & Storefront">
                     Online Orders &amp; Storefront (No App Download)
@@ -251,7 +251,7 @@ export function ContactSection() {
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-[#14388C] hover:bg-[#0F2C6E] rounded-xl transition-colors"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-[#6D28D9] hover:bg-[#5B21B6] rounded-xl transition-colors"
                 >
                   <Send className="w-4 h-4 text-[#FACC15]" />
                   <span>Submit Consultation Request</span>
@@ -262,7 +262,7 @@ export function ContactSection() {
 
           {/* Right 5 Cols: Direct Connect Card */}
           <div className="lg:col-span-5">
-            <div className="bg-[#14388C] text-white border border-[#1E40AF] rounded-2xl p-6 sm:p-8 space-y-6 shadow-xs">
+            <div className="bg-[#170C3B] text-white border border-[#2E1A6B] rounded-2xl p-6 sm:p-8 space-y-6 shadow-xs">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-[#FACC15]">
                   Direct Connect
@@ -270,7 +270,7 @@ export function ContactSection() {
                 <h3 className="mt-2 font-display text-2xl font-bold tracking-tight">
                   Chat directly on WhatsApp
                 </h3>
-                <p className="mt-2 text-sm text-sky-100 leading-relaxed">
+                <p className="mt-2 text-sm text-violet-100 leading-relaxed">
                   Prefer a quick voice note or message? Reach our Trinidad onboarding
                   team immediately to lock in the 40% OFF introductory launch rate.
                 </p>
@@ -289,12 +289,12 @@ export function ContactSection() {
               <div className="pt-5 border-t border-white/15 space-y-3 text-sm">
                 <a
                   href="mailto:hello@inkdica.com"
-                  className="flex items-center gap-3 text-sky-100 hover:text-white transition-colors"
+                  className="flex items-center gap-3 text-violet-100 hover:text-white transition-colors"
                 >
                   <Mail className="w-4 h-4 text-[#38BDF8] shrink-0" />
                   <span>hello@inkdica.com</span>
                 </a>
-                <div className="flex items-center gap-3 text-sky-100">
+                <div className="flex items-center gap-3 text-violet-100">
                   <MapPin className="w-4 h-4 text-[#FACC15] shrink-0" />
                   <span>Serving small businesses across Trinidad &amp; Tobago</span>
                 </div>

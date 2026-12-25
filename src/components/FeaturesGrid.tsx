@@ -20,7 +20,7 @@ const FEATURES = [
     detail: 'Accessible in any mobile or desktop browser',
     icon: Smartphone,
     spanClass: 'lg:col-span-5',
-    accentBg: 'bg-slate-50',
+    accentBg: 'bg-[#F7F5FC]',
   },
   {
     index: '03.',
@@ -30,7 +30,7 @@ const FEATURES = [
     detail: 'Built around your business workflows',
     icon: Briefcase,
     spanClass: 'lg:col-span-5',
-    accentBg: 'bg-slate-50',
+    accentBg: 'bg-[#F7F5FC]',
   },
   {
     index: '04.',
@@ -40,7 +40,7 @@ const FEATURES = [
     detail: 'One Ecosystem. Endless Possibilities.',
     icon: Globe,
     spanClass: 'lg:col-span-7',
-    accentBg: 'bg-[#14388C] text-white',
+    accentBg: 'bg-[#170C3B] text-white',
     dark: true,
     id: 'vtopia',
   },
@@ -52,10 +52,10 @@ export function FeaturesGrid() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mb-12">
-          <p className="text-xs font-bold tracking-wider uppercase text-[#0284C7]">
+          <p className="text-xs font-bold tracking-wider uppercase text-[#6D28D9]">
             Core Capabilities
           </p>
-          <h2 className="mt-2 font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight text-balance">
+          <h2 className="mt-2 font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#170C3B] tracking-tight text-balance">
             Everything a Trinidad small business needs to sell and grow online
           </h2>
           <p className="mt-3 text-base text-slate-600 leading-relaxed">
@@ -74,21 +74,21 @@ export function FeaturesGrid() {
                 id={feature.id}
                 key={feature.index}
                 className={`${feature.spanClass} ${feature.accentBg} border ${
-                  isDark ? 'border-[#1E40AF]' : 'border-slate-200'
+                  isDark ? 'border-[#2E1A6B]' : 'border-slate-200'
                 } rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-6`}
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="space-y-2">
                     <span
-                      className={`text-xs font-mono font-bold ${
-                        isDark ? 'text-[#FACC15]' : 'text-[#14388C]'
+                      className={`text-xs font-mono font-bold tabular-nums ${
+                        isDark ? 'text-[#FACC15]' : 'text-[#6D28D9]'
                       }`}
                     >
                       {feature.index}
                     </span>
                     <h3
                       className={`font-display text-xl sm:text-2xl font-bold tracking-tight ${
-                        isDark ? 'text-white' : 'text-slate-900'
+                        isDark ? 'text-white' : 'text-[#170C3B]'
                       }`}
                     >
                       {feature.title}
@@ -98,8 +98,8 @@ export function FeaturesGrid() {
                   <div
                     className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
                       isDark
-                        ? 'bg-white/15 text-[#FACC15]'
-                        : 'bg-white border border-slate-200 text-[#14388C]'
+                        ? 'bg-[#6D28D9]/40 border border-violet-400/30 text-[#FACC15]'
+                        : 'bg-white border border-slate-200 text-[#6D28D9]'
                     }`}
                   >
                     {isDark ? (
@@ -112,7 +112,7 @@ export function FeaturesGrid() {
 
                 <p
                   className={`text-sm sm:text-base leading-relaxed ${
-                    isDark ? 'text-sky-100' : 'text-slate-600'
+                    isDark ? 'text-violet-100' : 'text-slate-600'
                   }`}
                 >
                   {feature.description}
@@ -122,7 +122,7 @@ export function FeaturesGrid() {
                   className={`pt-4 border-t text-xs font-semibold ${
                     isDark
                       ? 'border-white/15 text-[#FACC15]'
-                      : 'border-slate-200 text-[#0284C7]'
+                      : 'border-slate-200 text-[#6D28D9]'
                   }`}
                 >
                   {feature.detail}

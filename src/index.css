@@ -6,6 +6,10 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
   --color-inkdica-royal: #14388C;
+  --color-inkdica-indigo: #170C3B;
+  --color-inkdica-violet: #6D28D9;
+  --color-inkdica-orchid: #7C3AED;
+  --color-inkdica-surface: #F7F5FC;
   --color-caribbean-sky: #0284C7;
   --color-caribbean-lagoon: #00A896;
   --color-sunburst-gold: #FACC15;
@@ -16,6 +20,8 @@
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #170C3B;
   }
 
   h1, h2, h3, h4, .font-display {
